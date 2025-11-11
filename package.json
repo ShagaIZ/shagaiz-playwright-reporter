@@ -1,0 +1,28 @@
+{
+  "name": "@shagaiz/playwright-reporter",
+  "version": "0.1.0",
+  "description": "Custom Playwright reporter by ShagaIZ",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint . || true",
+    "test": "echo \"no tests yet\"",
+    "prepare": "npm run build"
+  },
+  "keywords": [],
+  "author": "ShagaIZ",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShagaIZ/shagaiz-playwright-reporter"
+  },
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "1.56.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.0",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
+  }
+}
